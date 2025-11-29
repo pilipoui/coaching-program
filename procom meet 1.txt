@@ -1,0 +1,75 @@
+1 #include <iostream>
+2 using namespace std;
+3 
+4 int main (){
+5     cout << "Hello World" << end1;
+6     return 0;
+7 }
+
+~m3~ (operator) operand
+symbol untuk apapun yg ingin kita lakukan
+operator aritmatika, logika, perbandingan, penugasan
+int A = 3
+	var a menanmpung nilai 3 di Bahasa computer
+A += 3
+	A = A + 3
+10.0 langsung dikonversikan otomatis ke float
+= nya
+semua aplikasi pasti ada operasi aritmatikanya
+
+double price = 10000;
+double tax = price * 0.11;
+
+increment variable: var nya ditambah 1
+x++ -> x = x + 1
+y-- -> = y - 1
+decrement variable: var nya dikurang 1
+bool a = false, b = true, c = false;
+cout << (!a && b || c && b || !b);
+	true && true || false && false || false
+	true || false || false
+	outputnya true
+
+ 1. //cout << 10 / 3 << " "<< 10.0 / 3 << endl;
+2. cout << (5 == 5) << " " << (5 = 5);
+    //outputnya akan error karna yg benar pakai 2 =
+3. cout (True || False && False)
+    tingkatan yg akan dijalankan duluan:
+    1. ! negasi
+    2. && and
+    3. || or
+return 0;
+4.  bool a = true;
+    bool b = false;
+    bool c = true;
+    cout << (a && !b || c);
+        //outputnya true 
+
+5. int x = 5, y = 10;
+cout << (++x > y-- && x + y == 16);
+
+tes.cpp -o test.exe -> compilenya
+-o untuk mengubah test.cpp untuk diubah jadi binery code
+file hasil compile ditaruh di test.exe
+
+g++ if_nested_if.cpp -o if_nested_if.exe
+g++ test.cpp -o test_final.exe
+untuk merubah tempat penampungan sementara sebelum di print out
+
+bool nilainya hanya 1 / 0 jadi memori yg dipakai lebih kecil dari integer
+
+int
+byte
+double
+float
+string
+
+Do{
+		program do ini akan selalu dieksekusi minimal 1 kali walaupun salah
+}while(p=y)
+
+i++ = i+1
+for: dipakai jika sejak awal sudah ditentukan eberapa banyak pengulangannya
+while: ada nilai bebas sampai kapan perulangan akan dijalankan
+
+bikin matriks lebih efisien pakai nested loop

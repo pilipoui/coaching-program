@@ -1,0 +1,24 @@
+shortcut open terminal vsc:
+klik tombol diatas tab dan control bersamaan
+
+stream: aliran
+iostream:aliran input dan output
+#include berfungsi untuk meng copy paste seluruh iostreamnya
+	mengambil library
+namespace untuk memudahkan penulisan
+function
+beri ; setiap baris sebagai akhir dari baris
+
+variabel : untuk menyimpan data jadi pakailah
+
+ditengah proses agar bisa output hello world ada 5 tahap termasuk terminalnya
+	test.cpp -> pre-processing -> compileling -> linking -> terminal
+
+shortcut copy paste: alt+shift+panah Bawah
+
+untuk clear terminal klik cls lalu enter
+
+char karakter hanya menerima 1 karakter saja, tidak bisa lebih dari 1
+
+cout mengeluarkan
+cin menampung input yang akan dimasukkan oleh user
